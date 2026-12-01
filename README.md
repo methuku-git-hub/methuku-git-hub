@@ -8,7 +8,7 @@ I work in **probabilistic and extremal combinatorics**.
 
 ### [A proof of Vu’s conjecture](https://github.com/methuku-git-hub/vu-list-coloring)
 
-**Paper author:** Abhishek Methuku.
+**Paper authors:** Peter Bradshaw and Abhishek Methuku.
 
 The repository formalizes Theorem 1.1 in Lean.
 
