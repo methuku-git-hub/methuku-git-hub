@@ -6,6 +6,18 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
+### [A proof of the Erdős–Nešetřil conjecture for large $\Delta$](https://github.com/methuku-git-hub/erdos-nesetril-lean)
+
+**Paper author:** Abhishek Methuku.
+
+The repository formalizes Theorem 1.2 in Lean, including the exact certificate for Proposition 3.6.
+
+[Certificate and data for Proposition 3.6](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
+
+**Paper abstract**
+
+A strong edge-colouring of a graph is a partition of its edges into induced matchings. In 1985 Erdős and Nešetřil conjectured that every graph of maximum degree $\Delta$ has a strong edge-colouring with at most $\Delta^2 + \lfloor\Delta/2\rfloor^2$ colours, which would be best possible. We prove this conjecture for all sufficiently large $\Delta$.
+
 ### [A proof of Vu’s conjecture](https://github.com/methuku-git-hub/vu-list-coloring)
 
 **Paper authors:** Peter Bradshaw and Abhishek Methuku.
