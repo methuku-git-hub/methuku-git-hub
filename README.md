@@ -55,14 +55,15 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
 The [Lean formalisation of the December note](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)
-is in progress. Lean verifies the upper bound and the cubic case. The
-stronger lower bound still depends on two sampling arguments.
+is partially complete. Lean has verified the upper bound and the negative
+answer to Erdős’s question. Two sampling arguments remain to be formalised
+for the stronger lower bound.
 
 The [November version](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9) formalizes the earlier lower bound with exponent $7/2-o(1)$ and the upper bound.
 
 [Lean formalisation of the November version (Palomar, registered 25 November 2026)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1)
 
-**Abstract of the December note**
+**Abstract**
 
 Let $m(n)$ be the least $m$ for which there is a graph on $n$ vertices
 in which every set of $m$ vertices contains both a clique and an independent
@@ -74,9 +75,8 @@ $$
 $$
 
 for an absolute constant $C$. In particular, $m(n)$ grows faster than
-every fixed power of $\log n$. This answers negatively a question of
-Erdős (1991) about the third power and a question of Alon and Sudakov
-(2007) about the hundredth power.
+every fixed power of $\log n$. This gives negative answers to a question
+of Erdős (1991) and a question of Alon and Sudakov (2007).
 
 ### [Sharp Dirac thresholds for the generalized Oberwolfach problem](https://github.com/methuku-git-hub/generalized-oberwolfach-lean)
 
