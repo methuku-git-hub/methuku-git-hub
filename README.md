@@ -54,7 +54,7 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
-[Lean formalisation of the November theorem](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9) · [Palomar registration for that version](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1)
+[Lean formalisation of both bounds](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/44b6ed480331f0b905221dbd8c749aee9c17f710/Solution.lean) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/44b6ed480331f0b905221dbd8c749aee9c17f710/verification/december) · [Palomar registration of the earlier November theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1)
 
 **Abstract**
 
