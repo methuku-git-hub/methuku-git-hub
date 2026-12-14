@@ -50,33 +50,27 @@ of $\Omega(t^2/\log t)$ and an upper bound of $O(t^2)$ for $r(P_3,t)$.
 We improve the upper bound to $O(t^2/\log\log t)$, confirming the
 subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 
-### [Bounds for locally Ramsey graphs](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)
+### [Upper and lower bounds for locally Ramsey graphs](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)
 
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
-The [Lean formalisation of the December note](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)
-is partially complete. Lean has verified the upper bound and the negative
-answer to Erdős’s question. Two sampling arguments remain to be formalised
-for the stronger lower bound.
-
-The [November version](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9) formalizes the earlier lower bound with exponent $7/2-o(1)$ and the upper bound.
-
-[Lean formalisation of the November version (Palomar, registered 25 November 2026)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1)
+[Lean formalisation of the November theorem](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9) · [Palomar registration for that version](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1)
 
 **Abstract**
 
 Let $m(n)$ be the least $m$ for which there is a graph on $n$ vertices
 in which every set of $m$ vertices contains both a clique and an independent
-set of order $\lceil\log_2 n\rceil$. We prove that, for all sufficiently
-large $n$,
+set of order $\lceil\log_2 n\rceil$. We prove that there are absolute
+constants $c,C>0$ such that, for all sufficiently large $n$,
 
 $$
-\frac18(\ln\ln n)^{3/2} \le \ln m(n) \le C(\ln\ln n)^2
+c\,\frac{(\ln\ln n)^2}{\ln\ln\ln n} \le \ln m(n) \le C(\ln\ln n)^2.
 $$
 
-for an absolute constant $C$. In particular, $m(n)$ grows faster than
-every fixed power of $\log n$. This gives negative answers to a question
-of Erdős (1991) and a question of Alon and Sudakov (2007).
+Thus the upper and lower bounds on $\ln m(n)$ differ by a factor of
+order $\ln\ln\ln n$. In particular, $m(n)$ grows faster than every fixed
+power of $\log n$. This gives negative answers to a question of Erdős
+(1991) and a question of Alon and Sudakov (2007).
 
 ### [Sharp Dirac thresholds for the generalized Oberwolfach problem](https://github.com/methuku-git-hub/generalized-oberwolfach-lean)
 
