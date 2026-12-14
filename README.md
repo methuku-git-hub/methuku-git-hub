@@ -12,7 +12,7 @@ I work in **probabilistic and extremal combinatorics**.
 
 The repository formalizes Theorem 1.2 in Lean, including the exact certificate for Proposition 3.6.
 
-[Certificate and data for Proposition 3.6](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
+[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/b99f8220285973f10f449c6a4c9f9b8991f9a2d8/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.6](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
 
 **Paper abstract**
 
@@ -24,7 +24,7 @@ A strong edge-colouring of a graph is a partition of its edges into induced matc
 
 The repository formalizes Theorem 1.1 in Lean.
 
-[Lean formalisation (Palomar; registered 27 November 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000050&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/vu-list-coloring/blob/8a54f935dfd47a17174ca3002a8373bd3ff49cc5/Solution.lean) (27 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000050&version=1))
 
 **Paper abstract**
 
@@ -36,7 +36,7 @@ In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum 
 
 The repository formalizes the paper’s main Ramsey theorem in Lean.
 
-[Lean formalisation (Palomar; registered 26 November 2026)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000054&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/323a2c59f9cf617414b76b26e8449da1faab3eb9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000054&version=1))
 
 **Paper abstract**
 
@@ -54,7 +54,7 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
-[Lean formalisation of both bounds](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Solution.lean) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/verification/december) · [Palomar registration of the earlier November theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Solution.lean) (14 December 2026) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/verification/december) · [Earlier version](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1))
 
 **Abstract**
 
@@ -78,7 +78,7 @@ power of $\log n$. This gives negative answers to a question of Erdős
 
 The repository formalizes the paper’s main theorem in Lean.
 
-[Lean formalisation (Palomar; registered 18 November 2026)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-18-000003&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/generalized-oberwolfach-lean/blob/c0d30d23c6c58dc41c03c9ce126e1ce1d846519a/Solution.lean) (18 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-18-000003&version=1))
 
 **Paper abstract**
 
@@ -112,7 +112,7 @@ It also determines the sharp asymptotic degree threshold for resolvable cycle de
 
 The repository formalizes the paper’s independent-set theorem in Lean, assuming the stated Li–Postle coloring theorem.
 
-[Lean formalisation (Palomar; registered 27 October 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle/blob/ea281d7cf047227e8fde38bfc124db1117ed7c37/Solution.lean) (27 October 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1))
 
 **Paper abstract**
 
@@ -134,7 +134,7 @@ $$
 
 The repository formalizes the near-linear cycle theorem in Lean; the paper’s construction of examples with a linear gap is outside its scope.
 
-[Lean formalisation (Palomar; registered 27 October 2026)](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) (27 October 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1))
 
 **Paper abstract**
 
