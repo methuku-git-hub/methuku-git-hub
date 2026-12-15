@@ -12,7 +12,7 @@ I work in **probabilistic and extremal combinatorics**.
 
 The repository formalizes Theorem 1.2 in Lean, including the exact certificate for Proposition 3.6.
 
-[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/b99f8220285973f10f449c6a4c9f9b8991f9a2d8/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.6](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
+[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.6](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
 
 **Paper abstract**
 
