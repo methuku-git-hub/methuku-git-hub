@@ -8,11 +8,11 @@ I work in **probabilistic and extremal combinatorics**.
 
 ### [A proof of the Erdős–Nešetřil conjecture for large $\Delta$](https://github.com/methuku-git-hub/erdos-nesetril-lean)
 
-**Paper author:** Abhishek Methuku.
+**Paper authors:** Ramon I. Garcia, Bernard Lidický and Abhishek Methuku.
 
-The repository formalizes Theorem 1.2 in Lean, including the exact certificate for Proposition 3.6.
+The repository formalizes Theorems 1.2 and 1.3 in Lean, including the exact rational certificate for Proposition 3.5.
 
-[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.6](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
+[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.5](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
 
 **Paper abstract**
 
