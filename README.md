@@ -134,13 +134,14 @@ For graphs, this is the usual triangle, and the Ramsey number $R(C_3,K_t)$ has o
 Kostochka, Mubayi, and Verstraëte proved that $R(C_3,K_t^{(r)})=O_r(t^{3/2})$ for every fixed $r\ge3$ and showed that this bound is sharp up to a logarithmic factor.
 Motivated by the logarithmic saving in the graph case, they conjectured in 2013 that the upper bound could be improved to $o(t^{3/2})$.
 This conjecture has since received significant attention and has been reiterated in several papers.
-We [prove this conjecture](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/747781e3051d3f301295ffde6940fc7964c4451a/Solution.lean) by showing that, for every fixed $r\ge3$,
+We determine the order of magnitude of this Ramsey number by showing that, for every fixed $r\ge3$,
 
 $$
-R(C_3,K_t^{(r)})=O_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
+R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
 $$
 
-For $r=3$, we give a matching lower bound by modifying the construction of Kostochka, Mubayi, and Verstraëte.
+For the [upper bound](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/747781e3051d3f301295ffde6940fc7964c4451a/Solution.lean#L19) we sample an independent set, allowing vertices already selected to be removed later.
+For the lower bound we replace each point of a system of lines by a set of vertices and put edges both on the lines and inside these sets.
 
 ### [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs)
 
