@@ -6,6 +6,28 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
+### [Ramsey numbers of loose triangles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)
+
+**Paper authors:** Ayush Basu, Abhishek Dhawan and Abhishek Methuku.
+
+The repository formalizes the matching upper and lower bounds for every fixed $r\ge3$ and the independent-set bounds in Lean.
+
+[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/31298513589b226ac1bf305506ba7f4d9f72d730/Solution.lean) (16 December 2026)
+
+**Paper abstract**
+
+An $r$-uniform loose triangle $C_3$ consists of three edges that intersect pairwise in exactly one vertex and have no vertex common to all three.
+For graphs, this is the usual triangle, and the Ramsey number $R(C_3,K_t)$ has order of magnitude $t^2/\log t$ by celebrated results of Ajtai, Komlós, and Szemerédi and of Kim.
+
+Kostochka, Mubayi, and Verstraëte proved that $R(C_3,K_t^{(r)})=O_r(t^{3/2})$ for every fixed $r\ge3$ and showed that this bound is sharp up to a logarithmic factor.
+Motivated by the logarithmic saving in the graph case, they conjectured in 2013 that the upper bound could be improved to $o(t^{3/2})$.
+This conjecture has since received significant attention and has been reiterated in several papers.
+We determine the order of magnitude of this Ramsey number by showing that, for every fixed $r\ge3$,
+
+$$
+R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
+$$
+
 ### [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)
 
 **Paper authors:** Dong-yeap Kang, Abhishek Methuku, Aaditya Raghavan and Minh-Quan Vo.
@@ -125,23 +147,6 @@ It also determines the sharp asymptotic degree threshold for resolvable cycle de
 The repository formalizes the paper’s independent-set theorem in Lean, assuming the stated Li–Postle coloring theorem.
 
 [Lean formalisation](https://github.com/methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle/blob/ea281d7cf047227e8fde38bfc124db1117ed7c37/Solution.lean) (27 October 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1))
-
-**Paper abstract**
-
-An $r$-uniform loose triangle $C_3$ consists of three edges that intersect pairwise in exactly one vertex and have no vertex common to all three.
-For graphs, this is the usual triangle, and the Ramsey number $R(C_3,K_t)$ has order of magnitude $t^2/\log t$ by celebrated results of Ajtai, Komlós, and Szemerédi and of Kim.
-
-Kostochka, Mubayi, and Verstraëte proved that $R(C_3,K_t^{(r)})=O_r(t^{3/2})$ for every fixed $r\ge3$ and showed that this bound is sharp up to a logarithmic factor.
-Motivated by the logarithmic saving in the graph case, they conjectured in 2013 that the upper bound could be improved to $o(t^{3/2})$.
-This conjecture has since received significant attention and has been reiterated in several papers.
-We determine the order of magnitude of this Ramsey number by showing that, for every fixed $r\ge3$,
-
-$$
-R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
-$$
-
-For the [upper bound](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/747781e3051d3f301295ffde6940fc7964c4451a/Solution.lean#L19) we sample an independent set, allowing vertices already selected to be removed later.
-For the lower bound we replace each point of a system of lines by a set of vertices and put edges both on the lines and inside these sets.
 
 ### [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs)
 
