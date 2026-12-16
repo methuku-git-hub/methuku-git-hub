@@ -6,6 +6,18 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
+### [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)
+
+**Paper authors:** Dong-yeap Kang, Abhishek Methuku, Aaditya Raghavan and Minh-Quan Vo.
+
+The repository formalizes Theorem 1.1, its minimum-edge-size formulation and Corollary 1.2 in Lean.
+
+[Lean formalisation](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/Solution.lean) (16 December 2026)
+
+**Paper abstract**
+
+We prove that for all sufficiently large integers $n$ and all integers $t\ge 1$, every $n$-vertex multihypergraph with maximum degree at most $tn$ and maximum codegree at most $t$ has list chromatic index at most $tn$. In particular, taking $t=1$ answers a longstanding question of Faber for all sufficiently large $n$.
+
 ### [A proof of the Erdős–Nešetřil conjecture for large $\Delta$](https://github.com/methuku-git-hub/erdos-nesetril-lean)
 
 **Paper authors:** Ramon I. Garcia, Bernard Lidický and Abhishek Methuku.
