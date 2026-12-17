@@ -6,6 +6,44 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
+### [Hitting times for designs in random hypergraphs](https://github.com/methuku-git-hub/ordinary-designs-lean)
+
+**Paper authors** — Dong Yeap Kang, Hyunwoo Lee and Abhishek Methuku.
+
+The Lean formalization proves Lemma 2 on prescribing a packing at the hitting times, derives Theorem 1 from this lemma and derives Corollary 3 from Theorem 1.
+
+[Lean formalisation](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/5cfa8c31c6c37b527ba1541de214ee1827c43cb7/Solution.lean) (17 December 2026)
+
+**Paper abstract**
+
+Fix integers $k>t\ge 1$ and $\lambda\ge 1$. Let $n$ tend to infinity through values satisfying the necessary divisibility conditions for a $t\text{-}(n,k,\lambda)$ design. Expose the $k$-subsets of an $n$-element set one at a time in a uniformly random order. We prove that, with high probability, a simple $t\text{-}(n,k,\lambda)$ design first appears exactly when every $t$-set has been covered at least $\lambda$ times. For $\lambda=1$, this determines the hitting time for Steiner systems.
+
+As a consequence, we determine the sharp threshold and the limiting probability throughout the critical window for the existence of such a design in the binomial random hypergraph. Write $N=\binom{n}{t}$ and $B=\binom{n-t}{k-t}$. For each fixed real $x$, if
+
+$$
+pB=\log N+(\lambda-1)\log\log N-\log((\lambda-1)!)+x,
+$$
+
+then the probability that the random $k$-uniform hypergraph contains such a design tends to $\exp(-e^{-x})$.
+
+Under suitable spread and avoidance conditions, we can further require the design to contain a member of a prescribed family of sparse packings. This lemma is one of the key ingredients of our result and another companion paper on resolvable designs.
+
+### [Hitting times for resolvable designs in random hypergraphs](https://github.com/methuku-git-hub/resolvable-designs-lean)
+
+**Paper authors** — Dong Yeap Kang, Hyunwoo Lee and Abhishek Methuku.
+
+The Lean formalization proves Proposition 2 on forcing resolutions. Theorem 1 uses only the prescribed-packing lemma from the companion paper, and Corollary 3 follows from Theorem 1.
+
+[Lean formalisation](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/ResolvableSolution.lean) (17 December 2026) · [Proof with Lemma I.2](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/WithPaperI.lean)
+
+**Paper abstract**
+
+A resolution of a design is a partition of its blocks into parallel classes, each of which partitions the point set. Fix integers $k>t\ge 1$ and $\lambda\ge 1$, and suppose that $k\mid n$ and the necessary divisibility conditions for the existence of a $t\text{-}(n,k,\lambda)$ design hold. Expose the $k$-subsets of an $n$-element set in a uniformly random order. We prove that, with high probability, a resolvable simple $t\text{-}(n,k,\lambda)$ design first appears exactly when every $t$-set has been covered at least $\lambda$ times. In particular, this determines the hitting time for Kirkman triple systems when $n\equiv 3\pmod{6}$.
+
+For $t\ge 2$ and any fixed $0<\varepsilon<1$, we show that with high probability some design present at this hitting time admits at least $r^{(1-\varepsilon)M}$ distinct resolutions, where $M$ is the number of blocks and $r$ is the number of blocks through a point. We also determine the sharp threshold and the limiting probability throughout the critical window in a binomial $k$-uniform hypergraph on $n$ vertices. For $t\ge 2$, the same limiting probability holds even when we impose this lower bound on the number of resolutions.
+
+The key step for $t\ge 2$ is to construct sparse packings such that every completion to a design of index $\lambda$ admits this many resolutions. We obtain such a completion at the hitting time using the prescribed-packing lemma from our companion paper.
+
 ### [Ramsey numbers of loose cycles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)
 
 **Paper authors:** Ayush Basu, Abhishek Dhawan and Abhishek Methuku.
