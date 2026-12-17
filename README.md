@@ -140,14 +140,6 @@ In particular, $D\ge(3/4+\alpha)n$ suffices for any prescribed list of spanning 
 Our theorem settles, in a stronger form, conjectures of Glock–Joos–Kim–Kühn–Osthus (*J. Eur. Math. Soc.*, 2021) and Glock–Kühn–Osthus (*Surveys in Combinatorics 2021*) on sharp Dirac thresholds for the Oberwolfach problem.
 It also determines the sharp asymptotic degree threshold for resolvable cycle decompositions of regular graphs.
 
-### [Independent sets in hypergraphs with no loose triangle](https://github.com/methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle)
-
-**Paper authors:** Ayush Basu, Abhishek Dhawan and Abhishek Methuku.
-
-The repository formalizes the paper’s independent-set theorem in Lean, assuming the stated Li–Postle coloring theorem.
-
-[Lean formalisation](https://github.com/methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle/blob/ea281d7cf047227e8fde38bfc124db1117ed7c37/Solution.lean) (27 October 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1))
-
 ### [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs)
 
 **Paper authors:** Bowen Li and Abhishek Methuku.
