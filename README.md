@@ -6,27 +6,38 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
-### [Ramsey numbers of loose triangles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)
+### [Ramsey numbers of loose cycles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)
 
 **Paper authors:** Ayush Basu, Abhishek Dhawan and Abhishek Methuku.
 
-The repository formalizes the matching upper and lower bounds for every fixed $r\ge3$ and the independent-set bounds in Lean.
+The Lean proofs cover the matching bounds for loose triangles in every fixed uniformity $r\ge 3$, the independent-set bounds for triangles, and the conditional and unconditional lower bounds for longer cycles. The formalisation of the longer-cycle upper bound is in progress.
 
-[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/31298513589b226ac1bf305506ba7f4d9f72d730/Solution.lean) (16 December 2026)
+[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/3c70c670d5953978cd11410083653f9ed69453d2/Solution.lean) (16 December 2026)
 
 **Paper abstract**
 
 An $r$-uniform loose triangle $C_3$ consists of three edges that intersect pairwise in exactly one vertex and have no vertex common to all three.
 For graphs, this is the usual triangle, and the Ramsey number $R(C_3,K_t)$ has order of magnitude $t^2/\log t$ by celebrated results of Ajtai, Komlós, and Szemerédi and of Kim.
 
-Kostochka, Mubayi, and Verstraëte proved that $R(C_3,K_t^{(r)})=O_r(t^{3/2})$ for every fixed $r\ge3$ and showed that this bound is sharp up to a logarithmic factor.
+Kostochka, Mubayi, and Verstraëte proved that $R(C_3,K_t^{(r)})=O_r(t^{3/2})$ for every fixed $r\ge 3$ and showed that this bound is sharp up to a logarithmic factor.
 Motivated by the logarithmic saving in the graph case, they conjectured in 2013 that the upper bound could be improved to $o(t^{3/2})$.
 This conjecture has since received significant attention and has been reiterated in several papers.
-We determine the order of magnitude of this Ramsey number by showing that, for every fixed $r\ge3$,
+We prove their conjecture and determine the order of magnitude of this Ramsey number by showing that, for every fixed $r\ge 3$,
 
 $$
 R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
 $$
+
+For $\ell\ge 4$, let $C_\ell$ be the $r$-uniform loose cycle obtained by adding $r-2$ new vertices to each edge of a graph cycle of length $\ell$, using distinct vertices for different edges. Kostochka, Mubayi, and Verstraëte conjectured that $R(C_5,K_t^{(r)})=O_r(t^{5/4})$.
+Méroueh proved upper bounds of $O(t^{4/3})$ for $r=3$ and $O_r(t^{3/2})$ for $r\ge 4$.
+We prove this conjecture and, more generally, show that for every fixed $r\ge 3$ and $\ell\ge 4$,
+
+$$
+R(C_\ell,K_t^{(r)})=O_{r,\ell}\left(t^{\ell/(\ell-1)}\right).
+$$
+
+This also proves a conjecture of Nie and Verstraëte on nontrivial Berge cycles.
+By their lower bound, the result is tight up to a polylogarithmic factor assuming the Erdős girth conjecture.
 
 ### [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)
 
