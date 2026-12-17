@@ -10,9 +10,9 @@ I work in **probabilistic and extremal combinatorics**.
 
 **Paper authors:** Ayush Basu, Abhishek Dhawan and Abhishek Methuku.
 
-The Lean proofs cover the matching bounds for loose triangles in every fixed uniformity $r\ge 3$, the independent-set bounds for triangles, and the conditional and unconditional lower bounds for longer cycles. The formalisation of the longer-cycle upper bound is in progress.
+The Lean proofs cover the matching Ramsey bounds for loose triangles in every fixed uniformity $r\ge 3$, the upper and lower bounds for longer loose cycles, the independent-set bounds, and the Ramsey bounds for nontrivial Berge cycles.
 
-[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/3c70c670d5953978cd11410083653f9ed69453d2/Solution.lean) (16 December 2026)
+[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/7c9d1164021d39d6e3f8a76766922128547fee8e/Solution.lean) (16 December 2026)
 
 **Paper abstract**
 
