@@ -147,7 +147,7 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
-[Lean formalisation](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Solution.lean) (14 December 2026) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/verification/december) · [Earlier version](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1))
+[Lean formalisation](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Solution.lean) (14 December 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=2)) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/verification/december) · [Earlier version](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1))
 
 **Abstract**
 
