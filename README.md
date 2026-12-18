@@ -58,7 +58,7 @@ then the probability that $H^k(n,p)$ contains a simple resolvable $t\text{-}(n,k
 
 **Paper authors** Ayush Basu, Abhishek Dhawan, Bowen Li and Abhishek Methuku.
 
-[Lean formalisation of both Ramsey bounds](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/main/StatementReview.lean)
+[Lean formalisation of both Ramsey bounds](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/7b8a1fb07eecd664c9a37770f57f8ba46ad6f0b7/Solution.lean#L14)
 
 **Paper abstract**
 
