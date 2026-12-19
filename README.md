@@ -6,6 +6,24 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
+### [On the number of uncovered vertices of a random greedy matching](https://github.com/methuku-git-hub/random-greedy-matching-lean)
+
+**Paper authors** — Dong Yeap Kang and Abhishek Methuku.
+
+The Lean formalisation proves Theorem 1.2, the expectation bound for every $k\ge 3$ and $D\ge 1$ in the linear case.
+
+[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/36b7aaa4682ce76b02b88a6f9706b16526001693/Solution.lean) (19 December 2026) · [Statement](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/36b7aaa4682ce76b02b88a6f9706b16526001693/Challenge.lean)
+
+**Paper abstract**
+
+Let $k\ge 3$ be fixed and let $H$ be a $D$-regular linear $k$-uniform hypergraph on $n$ vertices, with $D\ge 1$. Consider the edges in a uniformly random order, selecting each edge disjoint from those already selected. If $U$ is the number of vertices left uncovered, we prove that
+
+$
+\mathbb E U = O_k\!\left(nD^{-1/(k-1)}\right).
+$
+
+This confirms a conjecture of Alon, Kim and Spencer without the polylogarithmic factor. For $k=3$, it gives a matching covering all but $O(n/\sqrt D)$ vertices. We also prove the same order of upper bound with high probability as $D\to\infty$, and extend both bounds to regular hypergraphs of higher codegree, allowing parallel edges.
+
 ### [Hitting times for designs in random hypergraphs](https://github.com/methuku-git-hub/ordinary-designs-lean)
 
 **Paper authors** — Dong Yeap Kang, Hyunwoo Lee, Yongjin Lee and Abhishek Methuku.
