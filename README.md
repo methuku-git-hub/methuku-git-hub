@@ -30,7 +30,7 @@ This confirms a conjecture of Alon, Kim and Spencer without the polylogarithmic 
 
 The Lean formalization proves Lemma 2 on prescribing a packing at the hitting times, derives Theorem 1 from this lemma and derives Corollary 3 from Theorem 1.
 
-[Lean formalisation](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/5cfa8c31c6c37b527ba1541de214ee1827c43cb7/Solution.lean) (17 December 2026)
+[Lean formalisation](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/5cfa8c31c6c37b527ba1541de214ee1827c43cb7/Solution.lean) (17 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000196&version=1))
 
 **Paper abstract**
 
@@ -52,7 +52,7 @@ For $t\ge 2$, we can further require the design at the hitting time to contain a
 
 The Lean formalization proves Proposition 2 on forcing resolutions. Theorem 1 uses only the prescribed-packing lemma from the companion paper, and Corollary 3 follows from Theorem 1.
 
-[Lean formalisation](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/ResolvableSolution.lean) (17 December 2026) · [Proof with Lemma I.2](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/WithPaperI.lean)
+[Lean formalisation](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/ResolvableSolution.lean) (17 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000197&version=1)) · [Proof with Lemma I.2](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/WithPaperI.lean)
 
 **Paper abstract**
 
