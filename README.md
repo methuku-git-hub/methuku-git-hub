@@ -18,9 +18,9 @@ The Lean formalisation proves Theorem 1.2, the expectation bound for every $k\ge
 
 Let $k\ge 3$ be fixed and let $H$ be a $D$-regular linear $k$-uniform hypergraph on $n$ vertices, with $D\ge 1$. Consider the edges in a uniformly random order, selecting each edge disjoint from those already selected. If $U$ is the number of vertices left uncovered, we prove that
 
-$
+$$
 \mathbb E U = O_k\!\left(nD^{-1/(k-1)}\right).
-$
+$$
 
 This confirms a conjecture of Alon, Kim and Spencer without the polylogarithmic factor. For $k=3$, it gives a matching covering all but $O(n/\sqrt D)$ vertices. We also prove the same order of upper bound with high probability as $D\to\infty$, and extend both bounds to regular hypergraphs of higher codegree, allowing parallel edges.
 
