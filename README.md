@@ -98,7 +98,7 @@ $$
 
 The repository formalizes Theorem 1.1, its minimum-edge-size formulation and Corollary 1.2 in Lean.
 
-[Lean formalisation](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/Solution.lean) (16 December 2026)
+[Lean formalisation](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/Solution.lean) (16 December 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000119&version=1))
 
 **Paper abstract**
 
