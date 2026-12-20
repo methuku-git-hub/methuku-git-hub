@@ -8,9 +8,9 @@ I work in **probabilistic and extremal combinatorics**.
 
 ### [On the number of uncovered vertices of a random greedy matching](https://github.com/methuku-git-hub/random-greedy-matching-lean)
 
-**Paper authors** — Dong Yeap Kang and Abhishek Methuku.
+**Paper authors:** Dong Yeap Kang and Abhishek Methuku.
 
-The Lean formalisation proves Theorem 1.2, the expectation bound for every $k\ge 3$ and $D\ge 1$ in the linear case.
+The repository formalizes Theorem 1.2 in Lean, proving the expectation bound for every $k\ge 3$ and $D\ge 1$ in the linear case.
 
 [Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/36b7aaa4682ce76b02b88a6f9706b16526001693/Solution.lean) (19 December 2026) · [Statement](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/36b7aaa4682ce76b02b88a6f9706b16526001693/Challenge.lean)
 
@@ -26,9 +26,9 @@ More generally, let $H$ be a $D$-regular $k$-uniform multi-hypergraph on $n$ ver
 
 ### [Hitting times for designs in random hypergraphs](https://github.com/methuku-git-hub/ordinary-designs-lean)
 
-**Paper authors** — Dong Yeap Kang, Hyunwoo Lee, Yongjin Lee and Abhishek Methuku.
+**Paper authors:** Dong Yeap Kang, Jaehoon Kim, Hyunwoo Lee and Abhishek Methuku.
 
-The Lean formalization proves Lemma 2 on prescribing a packing at the hitting times, derives Theorem 1 from this lemma and derives Corollary 3 from Theorem 1.
+The repository formalizes Lemma 2 on prescribing a packing at the hitting times in Lean. Theorem 1 follows from Lemma 2, and Corollary 3 follows from Theorem 1.
 
 [Lean formalisation](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/5cfa8c31c6c37b527ba1541de214ee1827c43cb7/Solution.lean) (17 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000196&version=1))
 
@@ -36,7 +36,7 @@ The Lean formalization proves Lemma 2 on prescribing a packing at the hitting ti
 
 Fix integers $k>t\ge 1$ and $\lambda\ge 1$. Let $n$ tend to infinity through values satisfying the necessary divisibility conditions for a $t\text{-}(n,k,\lambda)$ design. Expose the $k$-subsets of an $n$-element set one at a time in a uniformly random order. We prove that, with high probability, a simple $t\text{-}(n,k,\lambda)$ design first appears exactly when every $t$-set has been covered at least $\lambda$ times. For $\lambda=1$, this determines the hitting time for Steiner systems.
 
-We also determine the sharp threshold for the existence of such a design in the binomial random $k$-uniform hypergraph $H^k(n,p)$. For each fixed $x\in\mathbb R$, if
+In particular, we show that, for each fixed $x\in\mathbb R$, if
 
 $$
 p=\frac{\log\binom{n}{t}+(\lambda-1)\log\log\binom{n}{t}-\log((\lambda-1)!)+x}{\binom{n-t}{k-t}},
@@ -44,13 +44,11 @@ $$
 
 then the probability that $H^k(n,p)$ contains a simple $t\text{-}(n,k,\lambda)$ design tends to $\exp(-e^{-x})$.
 
-For $t\ge 2$, we can further require the design at the hitting time to contain a member of a prescribed family $\mathcal P$ of partial Steiner systems. In each member, every $t$-set must lie in at most one block and every $(t-1)$-set in at most $\varepsilon n$ blocks, for a sufficiently small constant $\varepsilon>0$. We also impose a spread condition that must hold even after forbidding up to a $\delta$-fraction of the $k$-sets through each point, for some fixed $\delta>0$. For every such choice of forbidden blocks, it must be possible to sample $P\in\mathcal P$ avoiding all forbidden blocks such that the probability that $P$ contains any given set of $s$ distinct blocks is at most $(\varepsilon n^{t-k})^s$. This prescribed-packing result is a key ingredient in our companion paper on hitting times for resolvable designs.
-
 ### [Hitting times for resolvable designs in random hypergraphs](https://github.com/methuku-git-hub/resolvable-designs-lean)
 
-**Paper authors** — Dong Yeap Kang, Hyunwoo Lee, Yongjin Lee and Abhishek Methuku.
+**Paper authors:** Dong Yeap Kang, Jaehoon Kim, Hyunwoo Lee and Abhishek Methuku.
 
-The Lean formalization proves Proposition 2 on forcing resolutions. Theorem 1 uses only the prescribed-packing lemma from the companion paper, and Corollary 3 follows from Theorem 1.
+The repository formalizes Proposition 2 on forcing resolutions in Lean. Theorem 1 uses only the prescribed-packing lemma from the companion paper, and Corollary 3 follows from Theorem 1.
 
 [Lean formalisation](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/ResolvableSolution.lean) (17 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000197&version=1)) · [Proof with Lemma I.2](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/WithPaperI.lean)
 
@@ -58,25 +56,25 @@ The Lean formalization proves Proposition 2 on forcing resolutions. Theorem 1 us
 
 A design is resolvable if its blocks can be partitioned into parallel classes, each of which partitions the point set. Fix integers $k>t\ge 1$ and $\lambda\ge 1$, and let $n$ tend to infinity through multiples of $k$ satisfying the necessary divisibility conditions for a $t\text{-}(n,k,\lambda)$ design.
 
-Expose the $k$-subsets of an $n$-element set in a uniformly random order. We prove that, with high probability, a simple resolvable $t\text{-}(n,k,\lambda)$ design first appears exactly when every $t$-set has been covered at least $\lambda$ times. In particular, when $n\equiv 3\pmod{6}$, a Kirkman triple system appears with high probability as soon as the last pair is covered in the random triple process.
+Expose the $k$-subsets of an $n$-element set in a uniformly random order. We prove that, with high probability, a simple resolvable $t\text{-}(n,k,\lambda)$ design first appears exactly when every $t$-set has been covered at least $\lambda$ times. When $n\equiv 3\pmod{6}$, a Kirkman triple system appears with high probability as soon as the last pair is covered in the random triple process.
 
 Let $M$ be the number of blocks in a $t\text{-}(n,k,\lambda)$ design and $r$ the number of blocks through a point. For $t\ge 2$ and any fixed $0<\varepsilon<1$, with high probability some design present at this hitting time admits at least $r^{(1-\varepsilon)M}$ distinct partitions of its blocks into parallel classes. This bound is asymptotically optimal in the exponent, since there are at most $r^M$ such partitions.
 
-A key ingredient of our proof for $t\ge 2$ is the construction of partial Steiner systems, that is, collections of $k$-sets in which every $t$-set is covered at most once. These systems have small maximum $(t-1)$-degree and are constructed so that every $t\text{-}(n,k,\lambda)$ design containing one of them admits at least $r^{(1-\varepsilon)M}$ distinct partitions into parallel classes. We then apply the prescribed-packing lemma from our companion paper on hitting times for designs to obtain such a design at the hitting time.
-
-We also determine the sharp threshold for the existence of a resolvable design in the binomial random $k$-uniform hypergraph $H^k(n,p)$. Write $N=\binom{n}{t}$ and $B=\binom{n-t}{k-t}$. For each fixed $x\in\mathbb R$, if
+In particular, we show that, for each fixed $x\in\mathbb R$, if
 
 $$
-pB=\log N+(\lambda-1)\log\log N-\log((\lambda-1)!)+x,
+p=\frac{\log\binom{n}{t}+(\lambda-1)\log\log\binom{n}{t}-\log((\lambda-1)!)+x}{\binom{n-t}{k-t}},
 $$
 
 then the probability that $H^k(n,p)$ contains a simple resolvable $t\text{-}(n,k,\lambda)$ design tends to $\exp(-e^{-x})$. For $t\ge 2$, the same limit holds for the probability that $H^k(n,p)$ contains a design admitting at least $r^{(1-\varepsilon)M}$ distinct partitions into parallel classes.
 
 ### [Ramsey numbers of loose triangles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)
 
-**Paper authors** Ayush Basu, Abhishek Dhawan, Bowen Li and Abhishek Methuku.
+**Paper authors:** Ayush Basu, Abhishek Dhawan, Bowen Li and Abhishek Methuku.
 
-[Lean formalisation of both Ramsey bounds](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/7b8a1fb07eecd664c9a37770f57f8ba46ad6f0b7/Solution.lean#L14)
+The repository formalizes both bounds in Theorem 1.2 in Lean.
+
+[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/7b8a1fb07eecd664c9a37770f57f8ba46ad6f0b7/Solution.lean#L14) (18 December 2026)
 
 **Paper abstract**
 
@@ -98,7 +96,7 @@ $$
 
 The repository formalizes Theorem 1.1, its minimum-edge-size formulation and Corollary 1.2 in Lean.
 
-[Lean formalisation](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/Solution.lean) (16 December 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000119&version=1))
+[Lean formalisation](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/Solution.lean) (16 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000119&version=1))
 
 **Paper abstract**
 
@@ -134,7 +132,7 @@ In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum 
 
 The repository formalizes the paper’s main Ramsey theorem in Lean.
 
-[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/323a2c59f9cf617414b76b26e8449da1faab3eb9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000054&version=1))
+[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/323a2c59f9cf617414b76b26e8449da1faab3eb9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000054&version=1))
 
 **Paper abstract**
 
@@ -152,9 +150,11 @@ subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
 
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
-[Lean formalisation](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Solution.lean) (14 December 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=2)) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/verification/december) · [Earlier version](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/c0e129b37ab3fc891b2fb7b7dda9583b2b2530b9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000030&version=1))
+The repository formalizes the upper and lower bounds in Theorem 1 in Lean.
 
-**Abstract**
+[Lean formalisation](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Solution.lean) (14 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000030&version=2)) · [Verification records](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/verification/december)
+
+**Paper abstract**
 
 Let $m(n)$ be the least $m$ for which there is a graph on $n$ vertices
 in which every set of $m$ vertices contains both a clique and an independent
@@ -176,7 +176,7 @@ power of $\log n$. This gives negative answers to a question of Erdős
 
 The repository formalizes the paper’s main theorem in Lean.
 
-[Lean formalisation](https://github.com/methuku-git-hub/generalized-oberwolfach-lean/blob/c0d30d23c6c58dc41c03c9ce126e1ce1d846519a/Solution.lean) (18 November 2026, [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-18-000003&version=1))
+[Lean formalisation](https://github.com/methuku-git-hub/generalized-oberwolfach-lean/blob/c0d30d23c6c58dc41c03c9ce126e1ce1d846519a/Solution.lean) (18 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-18-000003&version=1))
 
 **Paper abstract**
 
@@ -208,7 +208,7 @@ It also determines the sharp asymptotic degree threshold for resolvable cycle de
 
 **Paper authors:** Bowen Li and Abhishek Methuku.
 
-The repository formalizes the near-linear cycle theorem in Lean; the paper’s construction of examples with a linear gap is outside its scope.
+The repository formalizes the near-linear cycle theorem in Lean. The paper’s construction of examples with a linear gap is outside its scope.
 
 [Lean formalisation](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) (27 October 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1))
 
