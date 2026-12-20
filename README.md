@@ -10,9 +10,9 @@ I work in **probabilistic and extremal combinatorics**.
 
 **Paper authors:** Dong Yeap Kang and Abhishek Methuku.
 
-The repository formalizes Theorem 1.2 in Lean, proving the expectation bound for every $k\ge 3$ and $D\ge 1$ in the linear case.
+The Lean formalisation proves both parts of the weighted Theorem 1.4 and derives Theorems 1.2 and 1.3 and Corollary 1.5 from it.
 
-[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/36b7aaa4682ce76b02b88a6f9706b16526001693/Solution.lean) (19 December 2026) · [Statement](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/36b7aaa4682ce76b02b88a6f9706b16526001693/Challenge.lean)
+[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/0eba68734c8c784b9daafd96fb4848f857088a90/Solution.lean) (19 December 2026) · [Statements](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/0eba68734c8c784b9daafd96fb4848f857088a90/Challenge.lean)
 
 **Paper abstract**
 
