@@ -74,7 +74,7 @@ then the probability that $H^k(n,p)$ contains a simple resolvable $t\text{-}(n,k
 
 The repository formalizes both bounds in Theorem 1.2 in Lean.
 
-[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/f96ab4768a7b6b1a0bafa53715ac7fefefa24fbb/Solution.lean#L14) (18 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000024&version=1)) · [Earlier conditional independent-set bound on Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1)
+[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/f96ab4768a7b6b1a0bafa53715ac7fefefa24fbb/Solution.lean#L14) (18 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000024&version=1))
 
 **Paper abstract**
 
@@ -89,6 +89,8 @@ We prove the conjecture and determine the order of magnitude by showing that
 $$
 R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
 $$
+
+**Related result** · [Independent sets in hypergraphs with no loose triangle](https://github.com/methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle) ([Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1))
 
 ### [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)
 
