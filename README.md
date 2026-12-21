@@ -12,7 +12,7 @@ I work in **probabilistic and extremal combinatorics**.
 
 The Lean formalisation proves both parts of the weighted Theorem 1.4 and derives Theorems 1.2 and 1.3 and Corollary 1.5 from it.
 
-[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/0eba68734c8c784b9daafd96fb4848f857088a90/Solution.lean) (19 December 2026) · [Statements](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/0eba68734c8c784b9daafd96fb4848f857088a90/Challenge.lean)
+[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/c3534aa673bcda7d4c18a607925e5e7a30b36907/Solution.lean) (19 December 2026) · [Statements](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/c3534aa673bcda7d4c18a607925e5e7a30b36907/Challenge.lean)
 
 **Paper abstract**
 
@@ -74,7 +74,7 @@ then the probability that $H^k(n,p)$ contains a simple resolvable $t\text{-}(n,k
 
 The repository formalizes both bounds in Theorem 1.2 in Lean.
 
-[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/7b8a1fb07eecd664c9a37770f57f8ba46ad6f0b7/Solution.lean#L14) (18 December 2026)
+[Lean formalisation](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean/blob/f96ab4768a7b6b1a0bafa53715ac7fefefa24fbb/Solution.lean#L14) (18 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000024&version=1)) · [Earlier conditional independent-set bound on Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1)
 
 **Paper abstract**
 
