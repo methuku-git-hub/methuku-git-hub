@@ -102,7 +102,7 @@ The repository formalizes Theorem 1.1, its minimum-edge-size formulation and Cor
 
 We prove that for all sufficiently large integers $n$ and all integers $t\ge 1$, every $n$-vertex multihypergraph with maximum degree at most $tn$ and maximum codegree at most $t$ has list chromatic index at most $tn$. In particular, taking $t=1$ answers a longstanding question of Faber for all sufficiently large $n$.
 
-### [A proof of the Erdős–Nešetřil conjecture for large $\Delta$](https://github.com/methuku-git-hub/erdos-nesetril-lean)
+### [A proof of the Erdős–Nešetřil conjecture for large Δ](https://github.com/methuku-git-hub/erdos-nesetril-lean)
 
 **Paper authors:** Ramon I. Garcia, Bernard Lidický and Abhishek Methuku.
 
@@ -162,7 +162,7 @@ set of order $\lceil\log_2 n\rceil$. We prove that there are absolute
 constants $c,C>0$ such that, for all sufficiently large $n$,
 
 $$
-c\,\frac{(\ln\ln n)^2}{\ln\ln\ln n} \le \ln m(n) \le C(\ln\ln n)^2.
+c \frac{(\ln\ln n)^2}{\ln\ln\ln n} \le \ln m(n) \le C(\ln\ln n)^2.
 $$
 
 Thus the upper and lower bounds on $\ln m(n)$ differ by a factor of
