@@ -12,7 +12,7 @@ I work in **probabilistic and extremal combinatorics**.
 
 The Lean formalisation proves both parts of the weighted Theorem 1.4 and derives Theorems 1.2 and 1.3 and Corollary 1.5 from it.
 
-[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/c3534aa673bcda7d4c18a607925e5e7a30b36907/Solution.lean) (19 December 2026) · [Statements](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/c3534aa673bcda7d4c18a607925e5e7a30b36907/Challenge.lean)
+[Lean formalisation](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/c3534aa673bcda7d4c18a607925e5e7a30b36907/Solution.lean) (19 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000084&version=1)) · [Statements](https://github.com/methuku-git-hub/random-greedy-matching-lean/blob/c3534aa673bcda7d4c18a607925e5e7a30b36907/Challenge.lean)
 
 **Paper abstract**
 
