@@ -8,7 +8,7 @@ I work in **probabilistic and extremal combinatorics**.
 
 ### [On the number of uncovered vertices of a random greedy matching](https://github.com/methuku-git-hub/random-greedy-matching-lean)
 
-**Paper authors:** Dong Yeap Kang and Abhishek Methuku.
+**Paper authors:** Dong Yeap Kang, Yongjin Lee and Abhishek Methuku.
 
 The Lean formalisation proves both parts of the weighted Theorem 1.4 and derives Theorems 1.2 and 1.3 and Corollary 1.5 from it.
 
