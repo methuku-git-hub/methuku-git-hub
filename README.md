@@ -132,7 +132,7 @@ In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum 
 
 The Lean formalisation proves Theorems 1.1 and 1.2 unconditionally, including both Ramsey bounds.
 
-[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Solution.lean) (25 December 2026) · [Statements](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Challenge.lean)
+[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Solution.lean) (25 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000122&version=1)) · [Statements](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Challenge.lean)
 
 **Paper abstract**
 
