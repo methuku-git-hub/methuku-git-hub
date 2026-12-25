@@ -132,9 +132,9 @@ In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum 
 
 **Paper authors:** Abhishek Dhawan and Abhishek Methuku.
 
-The linked Lean formalisation proves the earlier upper bound $O(t^2/\log\log t)$.
+The Lean formalisation proves Theorems 1.1 and 1.2 unconditionally, including both Ramsey bounds.
 
-[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/323a2c59f9cf617414b76b26e8449da1faab3eb9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000054&version=1))
+[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/tree/2538c74948791a887540080f27ab3dde9a6316ae) (25 December 2026) · [Statements](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Challenge.lean)
 
 **Paper abstract**
 
