@@ -90,8 +90,6 @@ $$
 R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
 $$
 
-**Related result** · [Independent sets in hypergraphs with no loose triangle](https://github.com/methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle) ([Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000016&version=1))
-
 ### [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)
 
 **Paper authors:** Dong-yeap Kang, Abhishek Methuku, Aaditya Raghavan and Minh-Quan Vo.
@@ -134,7 +132,7 @@ In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum 
 
 The Lean formalisation proves Theorems 1.1 and 1.2 unconditionally, including both Ramsey bounds.
 
-[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/tree/2538c74948791a887540080f27ab3dde9a6316ae) (25 December 2026) · [Statements](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Challenge.lean)
+[Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Solution.lean) (25 December 2026) · [Statements](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/2538c74948791a887540080f27ab3dde9a6316ae/Challenge.lean)
 
 **Paper abstract**
 
@@ -148,15 +146,15 @@ for every fixed $s\ge4$. They asked for the order of $r(P_3,t)$, a
 question later reiterated by Bohman, Mubayi and Picollelli [\[9\]](https://arxiv.org/abs/1407.7192).
 We show that
 
-$$
+$
 r(P_3,t)=\Theta(t^2/\log t),
-$$
+$
 
 as suggested by Mattheus, Mubayi, Nie and Verstraëte [\[28\]](https://arxiv.org/abs/2409.01442).
-In fact, suppose that a family of triples on $n$ vertices contains no
-$P_3$. Let $d$ be the average number of triples containing a vertex.
-For large $d$ we show that some set of at least $c n\sqrt{(\log d)/d}$
-vertices contains no triple of the family, where $c>0$ is an absolute constant.
+In fact, we prove a stronger statement that yields the upper bound.
+For all sufficiently large $d$, every triple system on $n$ vertices
+with average degree at most $d$ and containing no $P_3$ has an independent
+set of size at least $c n\sqrt{(\log d)/d}$, where $c>0$ is an absolute constant.
 For a fixed 3-uniform tight tree $T$ with at least two edges,
 we prove that its Ramsey number $r(T,t)$ versus a clique of size
 $t$ has order $t^2/\log t$ if all edges of $T$ share a vertex.
