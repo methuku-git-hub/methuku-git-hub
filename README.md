@@ -146,9 +146,9 @@ for every fixed $s\ge4$. They asked for the order of $r(P_3,t)$, a
 question later reiterated by Bohman, Mubayi and Picollelli [\[9\]](https://arxiv.org/abs/1407.7192).
 We show that
 
-$
+$$
 r(P_3,t)=\Theta(t^2/\log t),
-$
+$$
 
 as suggested by Mattheus, Mubayi, Nie and Verstraëte [\[28\]](https://arxiv.org/abs/2409.01442).
 In fact, we prove a stronger statement that yields the upper bound.
