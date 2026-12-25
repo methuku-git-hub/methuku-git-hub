@@ -132,21 +132,36 @@ In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum 
 
 **Paper authors:** Abhishek Dhawan and Abhishek Methuku.
 
-The repository formalizes the paper’s main Ramsey theorem in Lean.
+The linked Lean formalisation proves the earlier upper bound $O(t^2/\log\log t)$.
 
 [Lean formalisation](https://github.com/methuku-git-hub/tp3-ramsey-lean/blob/323a2c59f9cf617414b76b26e8449da1faab3eb9/Solution.lean) (26 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000054&version=1))
 
 **Paper abstract**
 
-Let $r(P_s,t)$ denote the Ramsey number of the 3-uniform tight path with
-$s$ edges versus a clique on $t$ vertices. Results of Phelps and Rödl give
-$r(P_2,t)=\Theta(t^2/\log t)$. In 2013, Cooper and Mubayi proved that
-$r(P_s,t)=\Theta(t^2)$ for every fixed $s\ge4$. For the remaining case
-$s=3$, they asked for the order of $r(P_3,t)$, a question later reiterated
-by Bohman, Mubayi and Picollelli. Together, these results give a lower bound
-of $\Omega(t^2/\log t)$ and an upper bound of $O(t^2)$ for $r(P_3,t)$.
-We improve the upper bound to $O(t^2/\log\log t)$, confirming the
-subquadratic growth predicted by Mattheus, Mubayi, Nie and Verstraëte.
+Let $r(P_s,t)$ be the least $n$ such that every red–blue colouring of
+the triples of an $n$-element set gives either a red tight path $P_s$
+or a blue clique of size $t$. The path consists of $s$ consecutive
+triples on $s+2$ distinct vertices. In the clique every triple is blue.
+Results of Phelps and Rödl [\[33\]](https://combinatorialpress.com/ars/vol21/) give $r(P_2,t)=\Theta(t^2/\log t)$.
+In 2013, Cooper and Mubayi [\[14\]](https://arxiv.org/abs/1312.0813) proved that $r(P_s,t)=\Theta(t^2)$
+for every fixed $s\ge4$. They asked for the order of $r(P_3,t)$, a
+question later reiterated by Bohman, Mubayi and Picollelli [\[9\]](https://arxiv.org/abs/1407.7192).
+We show that
+
+$$
+r(P_3,t)=\Theta(t^2/\log t),
+$$
+
+as suggested by Mattheus, Mubayi, Nie and Verstraëte [\[28\]](https://arxiv.org/abs/2409.01442).
+In fact, suppose that a family of triples on $n$ vertices contains no
+$P_3$. Let $d$ be the average number of triples containing a vertex.
+For large $d$ we show that some set of at least $c n\sqrt{(\log d)/d}$
+vertices contains no triple of the family, where $c>0$ is an absolute constant.
+For a fixed 3-uniform tight tree $T$ with at least two edges,
+we prove that its Ramsey number $r(T,t)$ versus a clique of size
+$t$ has order $t^2/\log t$ if all edges of $T$ share a vertex.
+In the remaining case, Nie [\[32\]](https://doi.org/10.1002/jgt.70054) proved that $r(T,t)$ has order $t^2$.
+
 
 ### [Upper and lower bounds for locally Ramsey graphs](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)
 
