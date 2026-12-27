@@ -28,7 +28,7 @@ More generally, let $H$ be a $D$-regular $k$-uniform multi-hypergraph on $n$ ver
 
 **Paper authors:** Dong Yeap Kang, Jaehoon Kim, Hyunwoo Lee and Abhishek Methuku.
 
-The repository formalizes Lemma 2 on prescribing a packing at the hitting times in Lean. Theorem 1 follows from Lemma 2, and Corollary 3 follows from Theorem 1.
+All the main results of the paper have been formalised in Lean, including Theorem 1 on simultaneous hitting times and online schedules, Lemma 2 on prescribing a packing at the hitting times, and Corollary 3 on the critical window and sharp threshold.
 
 [Lean formalisation](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/5cfa8c31c6c37b527ba1541de214ee1827c43cb7/Solution.lean) (17 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000196&version=1))
 
@@ -48,7 +48,7 @@ then the probability that $H^k(n,p)$ contains a simple $t\text{-}(n,k,\lambda)$ 
 
 **Paper authors:** Dong Yeap Kang, Jaehoon Kim, Hyunwoo Lee and Abhishek Methuku.
 
-The repository formalizes Proposition 2 on forcing resolutions in Lean. Theorem 1 uses only the prescribed-packing lemma from the companion paper, and Corollary 3 follows from Theorem 1.
+All the main results of the paper have been formalised in Lean, including Theorem 1 on simultaneous hitting times and the number of resolutions, Proposition 2 on forcing resolutions, and Corollary 3 on the critical window and sharp threshold. The proof of Theorem 1 uses the formalised prescribed-packing lemma from the companion paper.
 
 [Lean formalisation](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/ResolvableSolution.lean) (17 December 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000197&version=1)) · [Proof with Lemma I.2](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/a3c373e0e45358c03d18f3d78119b5887f6ffaf3/WithPaperI.lean)
 
