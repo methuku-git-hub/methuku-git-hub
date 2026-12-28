@@ -223,18 +223,16 @@ It also determines the sharp asymptotic degree threshold for resolvable cycle de
 
 **Paper authors:** Bowen Li and Abhishek Methuku.
 
-[Lean formalisation of Theorem 1.1](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/981ceadc0e33bd07da042286f33d81108d51d7a7/CycleGap/Solution.lean) · [Proof files and scope](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/981ceadc0e33bd07da042286f33d81108d51d7a7)
+[Lean formalisation of Theorem 1.1](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/501075edf1b33be850f878a53a8bc01754c4925f/CycleGap/Solution.lean) · [Proof files and scope](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/501075edf1b33be850f878a53a8bc01754c4925f)
 
-The Lean proof covers both constructions, the exact gaps for the two-generator Cayley digraphs and their path bound. The formalisation of the general linear lower bound in Theorem 1.2 is in progress.
+The Lean proof covers both constructions, the exact gaps for the two-generator Cayley digraphs and their path bound. For Theorem 1.2, Lean currently proves [an intermediate lower bound](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/501075edf1b33be850f878a53a8bc01754c4925f/LinearCycles/LogarithmicBound.lean) of order $n/(\log n)^{22}$. The formalisation of the linear lower bound is in progress.
 
 **Earlier version** · [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs) · [Lean proof of the near-linear bound](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) · [Palomar, 27 October 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1)
 
 **Paper abstract**
 
-A digraph is vertex-transitive if its symmetries can take any vertex to any other while preserving every directed edge. How long a directed cycle must a connected vertex-transitive digraph on $n$ vertices contain? In 1978, Trotter and Erdős showed that a longest directed cycle in such a digraph can miss a vertex. This led Alspach to ask whether a longest directed cycle can miss arbitrarily many vertices.
+A digraph is vertex-transitive if its symmetries can take any vertex to any other while preserving the directed edges. How long a directed cycle must a connected vertex-transitive digraph on $n$ vertices contain? We prove a lower bound of $\delta n$ for $n\ge 2$ and an absolute constant $\delta>0$. This improves the bound of order $n^{1/3}$ of Bucić, Hendrey, Mohar, Steiner and Yepremyan and gives the same order of magnitude as in undirected graphs.
 
-Bucić, Hendrey, Mohar, Steiner and Yepremyan recently answered Alspach's question by constructing examples in which every directed cycle misses at least $(1-o(1))\log n$ vertices, where $o(1)$ tends to zero as $n$ grows. We confirm their conjecture that the number of missed vertices can be linear in $n$. For infinitely many $n$ we construct connected vertex-transitive digraphs in which a longest directed cycle misses exactly $n/6$ vertices and even a longest directed path misses $(1/6-o(1))n$ vertices. The vertices form a finite group, and each directed edge corresponds to right multiplication by one of two fixed elements.
-
-In the other direction, Bucić, Hendrey, Mohar, Steiner and Yepremyan proved that every connected vertex-transitive digraph on $n\ge 2$ vertices contains a directed cycle of length at least a positive constant times $n^{1/3}$. We prove a lower bound of $\delta n$ for an absolute constant $\delta>0$. In particular, the minimum possible lengths of a longest cycle in the directed and undirected settings have the same order of magnitude, as they conjectured.
+In the other direction, Bucić et al. answered a question of Alspach by constructing examples in which a longest cycle misses a number of vertices growing at least logarithmically with $n$. For infinitely many $n$ we construct examples in which a longest directed cycle misses exactly $n/6$ vertices and the proportion missed by a longest directed path also tends to $1/6$. The vertices form a finite group and the two arcs out of each vertex correspond to right multiplication by two fixed elements. Together our results settle two conjectures of Bucić et al.
 
 [Browse all repositories →](https://github.com/methuku-git-hub?tab=repositories)
