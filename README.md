@@ -219,18 +219,22 @@ In particular, $D\ge(3/4+\alpha)n$ suffices for any prescribed list of spanning 
 Our theorem settles, in a stronger form, conjectures of Glock–Joos–Kim–Kühn–Osthus (*J. Eur. Math. Soc.*, 2021) and Glock–Kühn–Osthus (*Surveys in Combinatorics 2021*) on sharp Dirac thresholds for the Oberwolfach problem.
 It also determines the sharp asymptotic degree threshold for resolvable cycle decompositions of regular graphs.
 
-### [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs)
+### [A linear bound for directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/linear-directed-cycles-lean)
 
 **Paper authors:** Bowen Li and Abhishek Methuku.
 
-The repository formalizes the near-linear cycle theorem in Lean. The paper’s construction of examples with a linear gap is outside its scope.
+[Lean formalisation of Theorem 1.1](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/f01b77370622c4d2038d2f6ed5cccf89df5705d1/CycleGap/Solution.lean) · [Proof files and scope](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/f01b77370622c4d2038d2f6ed5cccf89df5705d1)
 
-[Lean formalisation](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) (27 October 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1))
+The Lean proof covers both constructions, the exact gaps for the two-generator Cayley digraphs and their path bound. The formalisation of the general linear lower bound in Theorem 1.2 is in progress.
+
+**Earlier version** · [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs) · [Lean proof of the near-linear bound](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) · [Palomar, 27 October 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1)
 
 **Paper abstract**
 
-The search for Hamiltonian cycles in vertex-transitive graphs and digraphs is a classical problem at the interface of graph theory and group theory. Trotter and Erdős showed in 1978 that connected vertex-transitive digraphs need not be Hamiltonian. In light of this result, Alspach asked in 1981 whether their longest directed cycles can miss arbitrarily many vertices. Bucić, Hendrey, Mohar, Steiner and Yepremyan recently answered this question by constructing examples in which the longest directed cycle omits $(1-o(1))\log n$ vertices, and conjectured that the number omitted can be linear. We confirm their conjecture by constructing infinitely many connected vertex-transitive digraphs on $n$ vertices whose longest directed cycle omits at least $n/12$ vertices.
+How long a directed cycle must an $n$-vertex connected vertex-transitive digraph contain? In 1978, Trotter and Erdős showed that such digraphs need not be Hamiltonian. This led Alspach to ask whether a longest directed cycle can miss arbitrarily many vertices.
 
-We also prove that every connected vertex-transitive digraph on $n$ vertices contains a directed cycle of length $n^{1-o(1)}$. The proof uses a structural theorem of Tessera and Tointon to partition the vertices into equal-sized sets of small undirected diameter. For large parts, we join short directed paths while controlling their intersections. For small parts, we use the group structure of the quotient to construct a long cycle and choose the walks replacing its edges so that the resulting cycle has no repeated vertices.
+Bucić, Hendrey, Mohar, Steiner and Yepremyan recently answered Alspach's question by constructing examples in which every directed cycle misses at least $(1-o(1))\log n$ vertices. We confirm their conjecture that the number of missed vertices can be linear in $n$. For infinitely many $n$ we construct connected Cayley digraphs in which a longest directed cycle misses exactly $n/6$ vertices and even a longest directed path misses $(1/6-o(1))n$ vertices.
+
+In the other direction, Bucić, Hendrey, Mohar, Steiner and Yepremyan proved that every connected vertex-transitive digraph on $n\ge 2$ vertices contains a directed cycle of length $\Omega(n^{1/3})$. We improve this bound to $\Omega(n)$. In particular, the minimum possible lengths of a longest cycle in the directed and undirected settings have the same order of magnitude, as they conjectured.
 
 [Browse all repositories →](https://github.com/methuku-git-hub?tab=repositories)
