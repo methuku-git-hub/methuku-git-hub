@@ -225,7 +225,7 @@ It also determines the sharp asymptotic degree threshold for resolvable cycle de
 
 The repository formalizes **Theorems 1.1 and 1.2 unconditionally in Lean**. Theorem 1.1 gives both upper-bound constructions, including the exact gaps and the path bound for the two-generator Cayley digraphs. Theorem 1.2 gives the universal linear lower bound.
 
-[Lean formalisation](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/a75685336317e452e4f767c8c16a9795084c982c/CycleGap/Solution.lean) · [Statements](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/a75685336317e452e4f767c8c16a9795084c982c/CycleGap/Challenge.lean) · [Proof files](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/a75685336317e452e4f767c8c16a9795084c982c) · [Local verification](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/a75685336317e452e4f767c8c16a9795084c982c/VERIFICATION.md)
+[Lean formalisation](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/8d6d456231d640e651f1461d1d353448e1939d2b/CycleGap/Solution.lean) · [Statements](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/8d6d456231d640e651f1461d1d353448e1939d2b/CycleGap/Challenge.lean) · [Proof files](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/8d6d456231d640e651f1461d1d353448e1939d2b) · [Local verification](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/8d6d456231d640e651f1461d1d353448e1939d2b/VERIFICATION.md)
 
 The revised manuscript is intended to replace [arXiv:2607.05807v2](https://arxiv.org/abs/2607.05807v2).
 
