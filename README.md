@@ -221,13 +221,13 @@ It also determines the sharp asymptotic degree threshold for resolvable cycle de
 
 ### [A linear bound for directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/linear-directed-cycles-lean)
 
-**Paper authors:** Bowen Li and Abhishek Methuku.
+**Paper authors** · Bowen Li and Abhishek Methuku.
 
-[Lean formalisation of Theorem 1.1](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/501075edf1b33be850f878a53a8bc01754c4925f/CycleGap/Solution.lean) · [Proof files and scope](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/501075edf1b33be850f878a53a8bc01754c4925f)
+[Lean formalisation of Theorems 1.1 and 1.2](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/34f548488f5400b9e1b7f62ed1a1c7f309477c52/CycleGap/Solution.lean) · [Proof files](https://github.com/methuku-git-hub/linear-directed-cycles-lean/tree/34f548488f5400b9e1b7f62ed1a1c7f309477c52) · [Local verification](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/34f548488f5400b9e1b7f62ed1a1c7f309477c52/VERIFICATION.md)
 
-The Lean proof covers both constructions, the exact gaps for the two-generator Cayley digraphs and their path bound. For Theorem 1.2, Lean currently proves [an intermediate lower bound](https://github.com/methuku-git-hub/linear-directed-cycles-lean/blob/501075edf1b33be850f878a53a8bc01754c4925f/LinearCycles/LogarithmicBound.lean) of order $n/(\log n)^{22}$. The formalisation of the linear lower bound is in progress.
+Lean proves the uniform linear lower bound, both constructions and the exact gaps and path bound for the two-generator Cayley digraphs. The formalisation also covers the undirected bound, the comparison of longest paths and cycles in possibly disconnected digraphs, and the limiting fraction missed by a longest path in the Cayley examples.
 
-**Earlier version** · [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs) · [Lean proof of the near-linear bound](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) · [Palomar, 27 October 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1)
+**Earlier near-linear result** · [Nearly linear directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs) · [Lean proof of the near-linear bound](https://github.com/methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs/blob/16f43c7731a2d973e989c5e9006b62088dd3068d/directed-cycles-lean/Solution.lean) · [Palomar, 27 October 2026](https://palomar-registry.org/entry?id=PALOMAR-2026-10-27-000007&version=1)
 
 **Paper abstract**
 
