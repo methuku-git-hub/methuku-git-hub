@@ -10,6 +10,8 @@ I work in **probabilistic and extremal combinatorics**.
 
 **Paper authors:** Peter Bradshaw and Abhishek Methuku.
 
+[PDF draft](https://methuku-git-hub.github.io/papers/vu-conjecture/vu-conjecture.pdf)
+
 The repository formalizes Theorem 1.1 in Lean.
 
 [Lean formalisation](https://github.com/methuku-git-hub/vu-list-coloring/blob/8a54f935dfd47a17174ca3002a8373bd3ff49cc5/Solution.lean) (27 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000050&version=1))
