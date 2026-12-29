@@ -6,6 +6,32 @@ I work in **probabilistic and extremal combinatorics**.
 
 ## Research projects
 
+### [A proof of the Erdős–Nešetřil conjecture for large Δ](https://github.com/methuku-git-hub/erdos-nesetril-lean)
+
+**Paper authors:** Ramon I. Garcia, Bernard Lidický and Abhishek Methuku.
+
+[PDF draft](https://methuku-git-hub.github.io/papers/erdos-nesetril-conjecture/erdos-nesetril-conjecture.pdf)
+
+The repository formalizes Theorems 1.2 and 1.3 in Lean, including the exact rational certificate for Proposition 3.5.
+
+[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.5](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
+
+**Paper abstract**
+
+A strong edge-colouring of a graph is a partition of its edges into induced matchings. In 1985 Erdős and Nešetřil conjectured that every graph of maximum degree $\Delta$ has a strong edge-colouring with at most $\Delta^2 + \lfloor\Delta/2\rfloor^2$ colours, which would be best possible. We prove this conjecture for all sufficiently large $\Delta$.
+
+### [A proof of Vu’s conjecture](https://github.com/methuku-git-hub/vu-list-coloring)
+
+**Paper authors:** Peter Bradshaw and Abhishek Methuku.
+
+The repository formalizes Theorem 1.1 in Lean.
+
+[Lean formalisation](https://github.com/methuku-git-hub/vu-list-coloring/blob/8a54f935dfd47a17174ca3002a8373bd3ff49cc5/Solution.lean) (27 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000050&version=1))
+
+**Paper abstract**
+
+In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum degree $\Delta$ in which any two distinct vertices have at most $\zeta\Delta$ common neighbors can be properly colored from arbitrary lists of $(\zeta+o(1))\Delta$ colors per vertex. In this paper we prove Vu’s conjecture.
+
 ### [On the number of uncovered vertices of a random greedy matching](https://github.com/methuku-git-hub/random-greedy-matching-lean)
 
 **Paper authors:** Dong Yeap Kang, Yongjin Lee and Abhishek Methuku.
@@ -102,30 +128,6 @@ The repository formalizes Theorem 1.1, its minimum-edge-size formulation and Cor
 
 We prove that for all sufficiently large integers $n$ and all integers $t\ge 1$, every $n$-vertex multihypergraph with maximum degree at most $tn$ and maximum codegree at most $t$ has list chromatic index at most $tn$. In particular, taking $t=1$ answers a longstanding question of Faber for all sufficiently large $n$.
 
-### [A proof of the Erdős–Nešetřil conjecture for large Δ](https://github.com/methuku-git-hub/erdos-nesetril-lean)
-
-**Paper authors:** Ramon I. Garcia, Bernard Lidický and Abhishek Methuku.
-
-The repository formalizes Theorems 1.2 and 1.3 in Lean, including the exact rational certificate for Proposition 3.5.
-
-[Lean formalisation](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) (12 December 2026) · [Certificate and data for Proposition 3.5](https://github.com/methuku-git-hub/erdos-nesetril-certificate)
-
-**Paper abstract**
-
-A strong edge-colouring of a graph is a partition of its edges into induced matchings. In 1985 Erdős and Nešetřil conjectured that every graph of maximum degree $\Delta$ has a strong edge-colouring with at most $\Delta^2 + \lfloor\Delta/2\rfloor^2$ colours, which would be best possible. We prove this conjecture for all sufficiently large $\Delta$.
-
-### [A proof of Vu’s conjecture](https://github.com/methuku-git-hub/vu-list-coloring)
-
-**Paper authors:** Peter Bradshaw and Abhishek Methuku.
-
-The repository formalizes Theorem 1.1 in Lean.
-
-[Lean formalisation](https://github.com/methuku-git-hub/vu-list-coloring/blob/8a54f935dfd47a17174ca3002a8373bd3ff49cc5/Solution.lean) (27 November 2026, [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000050&version=1))
-
-**Paper abstract**
-
-In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum degree $\Delta$ in which any two distinct vertices have at most $\zeta\Delta$ common neighbors can be properly colored from arbitrary lists of $(\zeta+o(1))\Delta$ colors per vertex. In this paper we prove Vu’s conjecture.
-
 ### [On the Ramsey number of a tight path of length 3 versus a clique](https://github.com/methuku-git-hub/tp3-ramsey-lean)
 
 **Paper authors:** Abhishek Dhawan and Abhishek Methuku.
@@ -188,6 +190,8 @@ power of $\log n$. This gives negative answers to a question of Erdős
 ### [Sharp Dirac thresholds for the generalized Oberwolfach problem](https://github.com/methuku-git-hub/generalized-oberwolfach-lean)
 
 **Paper authors:** Dong Yeap Kang, Abhishek Methuku and Pablo Oviedo.
+
+[Paper (PDF)](https://methuku-git-hub.github.io/papers/generalized-oberwolfach/generalized-oberwolfach.pdf) · [arXiv 2612.21546v1](https://arxiv.org/abs/2612.21546v1)
 
 The repository formalizes the paper’s main theorem in Lean.
 
