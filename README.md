@@ -1,6 +1,6 @@
 # Abhishek Methuku
 
-I work in **probabilistic and extremal combinatorics**.
+I’m a mathematician working in **probabilistic combinatorics**.
 
 [Website](https://sites.google.com/view/abhishekmethuku/home) · [Publications](https://sites.google.com/view/abhishekmethuku/research) · [Research and PDFs](https://methuku-git-hub.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=cJOfkakAAAAJ&hl=en)
 
