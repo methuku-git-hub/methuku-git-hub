@@ -6,7 +6,7 @@ I’m a mathematician working in **probabilistic combinatorics**.
 
 ## Research projects
 
-### [A proof of Vu’s conjecture](https://github.com/methuku-git-hub/vu-list-coloring)
+### 1. [A proof of Vu’s conjecture](https://github.com/methuku-git-hub/vu-list-coloring)<a name="a-proof-of-vus-conjecture"></a>
 
 **Paper authors:** Peter Bradshaw and Abhishek Methuku.
 
@@ -20,7 +20,9 @@ The repository formalizes Theorem 1.1 in Lean.
 
 In 2002, Vu conjectured that, for every fixed $\zeta>0$, every graph of maximum degree $\Delta$ in which any two distinct vertices have at most $\zeta\Delta$ common neighbors can be properly colored from arbitrary lists of $(\zeta+o(1))\Delta$ colors per vertex. In this paper we prove Vu’s conjecture.
 
-### [A proof of the Erdős–Nešetřil conjecture for large Δ](https://github.com/methuku-git-hub/erdos-nesetril-lean)
+---
+
+### 2. [A proof of the Erdős–Nešetřil conjecture for large Δ](https://github.com/methuku-git-hub/erdos-nesetril-lean)<a name="a-proof-of-the-erdősnešetřil-conjecture-for-large-δ"></a>
 
 **Paper authors:** Ramon I. Garcia, Bernard Lidický and Abhishek Methuku.
 
@@ -34,7 +36,9 @@ The repository formalizes Theorems 1.2 and 1.3 in Lean, including the exact rati
 
 A strong edge-colouring of a graph is a partition of its edges into induced matchings. In 1985 Erdős and Nešetřil conjectured that every graph of maximum degree $\Delta$ has a strong edge-colouring with at most $\Delta^2 + \lfloor\Delta/2\rfloor^2$ colours, which would be best possible. We prove this conjecture for all sufficiently large $\Delta$.
 
-### [On the number of uncovered vertices of a random greedy matching](https://github.com/methuku-git-hub/random-greedy-matching-lean)
+---
+
+### 3. [On the number of uncovered vertices of a random greedy matching](https://github.com/methuku-git-hub/random-greedy-matching-lean)<a name="on-the-number-of-uncovered-vertices-of-a-random-greedy-matching"></a>
 
 **Paper authors:** Dong Yeap Kang, Yongjin Lee and Abhishek Methuku.
 
@@ -52,7 +56,9 @@ We also show that, with high probability as $D\to\infty$, the matching covers al
 
 More generally, let $H$ be a $D$-regular $k$-uniform multi-hypergraph on $n$ vertices with maximum codegree $\Lambda$, where we allow repeated edges and count each copy separately. The number of vertices left uncovered is $O(n(\Lambda/D)^{1/(k-1)})$ in expectation and, as $D/\Lambda\to\infty$, with high probability.
 
-### [Hitting times for designs in random hypergraphs](https://github.com/methuku-git-hub/ordinary-designs-lean)
+---
+
+### 4. [Hitting times for designs in random hypergraphs](https://github.com/methuku-git-hub/ordinary-designs-lean)<a name="hitting-times-for-designs-in-random-hypergraphs"></a>
 
 **Paper authors:** Dong Yeap Kang, Jaehoon Kim, Hyunwoo Lee and Abhishek Methuku.
 
@@ -72,7 +78,9 @@ $$
 
 then the probability that $H^k(n,p)$ contains a simple $t\text{-}(n,k,\lambda)$ design tends to $\exp(-e^{-x})$.
 
-### [Hitting times for resolvable designs in random hypergraphs](https://github.com/methuku-git-hub/resolvable-designs-lean)
+---
+
+### 5. [Hitting times for resolvable designs in random hypergraphs](https://github.com/methuku-git-hub/resolvable-designs-lean)<a name="hitting-times-for-resolvable-designs-in-random-hypergraphs"></a>
 
 **Paper authors:** Dong Yeap Kang, Jaehoon Kim, Hyunwoo Lee and Abhishek Methuku.
 
@@ -96,7 +104,9 @@ $$
 
 then the probability that $H^k(n,p)$ contains a simple resolvable $t\text{-}(n,k,\lambda)$ design tends to $\exp(-e^{-x})$. For $t\ge 2$, the same limit holds for the probability that $H^k(n,p)$ contains a design admitting at least $r^{(1-\varepsilon)M}$ distinct partitions into parallel classes.
 
-### [Ramsey numbers of loose triangles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)
+---
+
+### 6. [Ramsey numbers of loose triangles versus cliques](https://github.com/methuku-git-hub/loose-triangle-ramsey-lean)<a name="ramsey-numbers-of-loose-triangles-versus-cliques"></a>
 
 **Paper authors:** Ayush Basu, Abhishek Dhawan, Bowen Li and Abhishek Methuku.
 
@@ -118,7 +128,9 @@ $$
 R(C_3,K_t^{(r)})=\Theta_r\left(\frac{t^{3/2}}{\sqrt{\log t}}\right).
 $$
 
-### [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)
+---
+
+### 7. [List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree](https://github.com/methuku-git-hub/list-efl-lean)<a name="list-erdősfaberlovász-conjecture-and-its-generalizations-for-bounded-codegree"></a>
 
 **Paper authors:** Dong-yeap Kang, Abhishek Methuku, Aaditya Raghavan and Minh-Quan Vo.
 
@@ -130,7 +142,9 @@ The repository formalizes Theorem 1.1, its minimum-edge-size formulation and Cor
 
 We prove that for all sufficiently large integers $n$ and all integers $t\ge 1$, every $n$-vertex multihypergraph with maximum degree at most $tn$ and maximum codegree at most $t$ has list chromatic index at most $tn$. In particular, taking $t=1$ answers a longstanding question of Faber for all sufficiently large $n$.
 
-### [On the Ramsey number of a tight path of length 3 versus a clique](https://github.com/methuku-git-hub/tp3-ramsey-lean)
+---
+
+### 8. [On the Ramsey number of a tight path of length 3 versus a clique](https://github.com/methuku-git-hub/tp3-ramsey-lean)<a name="on-the-ramsey-number-of-a-tight-path-of-length-3-versus-a-clique"></a>
 
 **Paper authors:** Abhishek Dhawan and Abhishek Methuku.
 
@@ -165,7 +179,9 @@ $t$ has order $t^2/\log t$ if all edges of $T$ share a vertex.
 In the remaining case, Nie [\[32\]](https://doi.org/10.1002/jgt.70054) proved that $r(T,t)$ has order $t^2$.
 
 
-### [Upper and lower bounds for locally Ramsey graphs](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)
+---
+
+### 9. [Upper and lower bounds for locally Ramsey graphs](https://github.com/methuku-git-hub/locally-ramsey-lean/tree/superpolylog)<a name="upper-and-lower-bounds-for-locally-ramsey-graphs"></a>
 
 **Paper authors:** József Balogh, Matija Bucić, Haoran Luo and Abhishek Methuku.
 
@@ -189,7 +205,9 @@ order $\ln\ln\ln n$. In particular, $m(n)$ grows faster than every fixed
 power of $\log n$. This gives negative answers to a question of Erdős
 (1991) and a question of Alon and Sudakov (2007).
 
-### [Sharp Dirac thresholds for the generalized Oberwolfach problem](https://github.com/methuku-git-hub/generalized-oberwolfach-lean)
+---
+
+### 10. [Sharp Dirac thresholds for the generalized Oberwolfach problem](https://github.com/methuku-git-hub/generalized-oberwolfach-lean)<a name="sharp-dirac-thresholds-for-the-generalized-oberwolfach-problem"></a>
 
 **Paper authors:** Dong Yeap Kang, Abhishek Methuku and Pablo Oviedo.
 
@@ -225,7 +243,9 @@ In particular, $D\ge(3/4+\alpha)n$ suffices for any prescribed list of spanning 
 Our theorem settles, in a stronger form, conjectures of Glock–Joos–Kim–Kühn–Osthus (*J. Eur. Math. Soc.*, 2021) and Glock–Kühn–Osthus (*Surveys in Combinatorics 2021*) on sharp Dirac thresholds for the Oberwolfach problem.
 It also determines the sharp asymptotic degree threshold for resolvable cycle decompositions of regular graphs.
 
-### [A linear bound for directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/linear-directed-cycles-lean)
+---
+
+### 11. [A linear bound for directed cycles in vertex-transitive digraphs](https://github.com/methuku-git-hub/linear-directed-cycles-lean)<a name="a-linear-bound-for-directed-cycles-in-vertex-transitive-digraphs"></a>
 
 **Paper authors:** Bowen Li and Abhishek Methuku.
 
